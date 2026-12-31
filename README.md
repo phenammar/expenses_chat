@@ -1,4 +1,5 @@
-# Technician expense chat
+# Technician expense chat    (Sprints project)
+
 
 A Streamlit app for extracting technician expenses from text and receipt images, validating the result with Pydantic, and saving confirmed expenses to `expenses.json`.
 
