@@ -1,0 +1,35 @@
+[
+  {
+    "id": "4e078acb-f3a6-4791-bb98-b9fa8e7d8259",
+    "technician": "Technician",
+    "amount": 164.0,
+    "category": "fuel",
+    "description": "fuel",
+    "merchant": null,
+    "expense_date": null,
+    "source_message": "164 fuel, 37 tips",
+    "saved_at": "2026-12-31T20:00:59.539672+00:00"
+  },
+  {
+    "id": "c10b6c84-f388-4355-9136-e44782e79fda",
+    "technician": "Technician",
+    "amount": 37.0,
+    "category": "other",
+    "description": "tips",
+    "merchant": null,
+    "expense_date": null,
+    "source_message": "164 fuel, 37 tips",
+    "saved_at": "2026-12-31T20:00:59.539672+00:00"
+  },
+  {
+    "id": "6a844f30-b6cb-4e57-82eb-96b2588b0732",
+    "technician": "Technician",
+    "amount": 43.1,
+    "category": "fuel",
+    "description": "Fuel purchase of Unleaded 87",
+    "merchant": "QUICK FUEL STATION",
+    "expense_date": "2026-03-18",
+    "source_message": "",
+    "saved_at": "2026-12-31T20:05:18.846153+00:00"
+  }
+]
